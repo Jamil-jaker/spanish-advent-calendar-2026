@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario de Adviento 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Lora:ital,wght@0,500;0,700;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow-canvas"></canvas>
+  <div class="snow-hills"></div>
+
+  <!-- Top lights garland -->
+  <div class="lights-garland" aria-hidden="true">
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+  </div>
+
+  <header>
+    <div class="top-ornament" aria-hidden="true">🎄 ✨ 🦌</div>
+    <h1>Calendario de Adviento 2026</h1>
+    <p class="subtitle">
+      Abre una ventana cada día de diciembre y descubre un refrán tradicional navideño.
+    </p>
+    <div class="progress-bar-container" role="status" aria-live="polite">
+      <div class="progress-text">
+        Ventanas descubiertas: <span id="opened-count">0</span> / 25
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="calendar-grid" id="calendar-grid" aria-label="Ventanas del Calendario de Adviento"></section>
+  </main>
+
+  <!-- Surprise modal -->
+  <div class="modal-backdrop" id="surprise-modal" role="dialog" aria-modal="true" aria-labelledby="modal-day-title">
+    <div class="modal-card">
+      <button class="modal-close" id="close-modal-btn" aria-label="Cerrar ventana">&times;</button>
+      <span class="modal-day-tag" id="modal-day-title">1 de Diciembre</span>
+      <span class="modal-emoji" id="modal-emoji">🎄</span>
+      <div class="proverb-box">
+        <p class="proverb-quote" id="modal-proverb">"Refrán"</p>
+      </div>
+      <p class="proverb-meaning" id="modal-meaning">Significado del refrán.</p>
+      <div class="modal-actions">
+        <button class="btn-action btn-copy" id="copy-proverb-btn">📋 Copiar refrán</button>
+        <button class="btn-action btn-done" id="accept-modal-btn">✨ Seguir explorando</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast-msg"></div>
+
+  <footer>
+    <p class="footer-title">Proyecto Práctico Individual • Calendario de Adviento Digital 2026</p>
+    <div class="footer-controls">
+      <button class="footer-btn" id="toggle-review-btn">🔍 Modo Repaso: Desactivado</button>
+      <button class="footer-btn" id="reset-calendar-btn">🔄 Reiniciar calendario</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
